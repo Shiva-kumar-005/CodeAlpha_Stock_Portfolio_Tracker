@@ -1,0 +1,22 @@
+=============================================
+      STOCK PORTFOLIO TRACKER
+=============================================
+
+Enter Stock Name (or 'done' to finish): AAPL
+
+Enter Quantity: 2
+
+AAPL = ₹360
+
+Enter Stock Name (or 'done' to finish): TSLA
+
+Enter Quantity: 3
+
+TSLA = ₹750
+
+Enter Stock Name (or 'done' to finish): done
+
+==============================
+Total Investment = ₹1110
+Portfolio saved to portfolio.txt
+==============================
